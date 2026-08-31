@@ -1,0 +1,6 @@
+{
+  "name": "AIRCAST-NCR",
+  "description": "Weather-Coupled Air Pollution Intelligence & Decision-Support Platform for Delhi NCR",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
