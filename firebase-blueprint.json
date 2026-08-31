@@ -1,0 +1,41 @@
+{
+  "entities": {
+    "users": {
+      "description": "User profiles and preferences",
+      "fields": {
+        "email": { "type": "string", "description": "User email address" },
+        "displayName": { "type": "string", "description": "User display name" },
+        "photoURL": { "type": "string", "description": "Profile picture URL" },
+        "role": { "type": "string", "description": "User role: analyst, officer, public" },
+        "organization": { "type": "string", "description": "Agency or department name" },
+        "preferredStationId": { "type": "string", "description": "Default monitoring station ID" },
+        "createdAt": { "type": "string", "description": "ISO timestamp of creation" },
+        "lastLoginAt": { "type": "string", "description": "ISO timestamp of last login" }
+      }
+    },
+    "users/{userId}/bookmarks": {
+      "description": "User-specific bookmarked monitoring stations and threshold triggers",
+      "fields": {
+        "stationId": { "type": "string", "description": "Station unique identifier" },
+        "stationName": { "type": "string", "description": "Station name" },
+        "aqiAlertThreshold": { "type": "number", "description": "AQI threshold for notification" },
+        "notes": { "type": "string", "description": "User notes on this station" },
+        "createdAt": { "type": "string", "description": "ISO timestamp" }
+      }
+    },
+    "decision_logs": {
+      "description": "Operational directives and incident reports logged by authorized officers",
+      "fields": {
+        "authorId": { "type": "string", "description": "UID of author" },
+        "authorName": { "type": "string", "description": "Display name of author" },
+        "stationId": { "type": "string", "description": "Station identifier" },
+        "stationName": { "type": "string", "description": "Station name" },
+        "actionType": { "type": "string", "description": "GRAP Stage, Verification Order, Surveillance" },
+        "description": { "type": "string", "description": "Action details" },
+        "targetAqi": { "type": "number", "description": "Observed or forecasted AQI" },
+        "status": { "type": "string", "description": "active, dispatched, resolved" },
+        "createdAt": { "type": "string", "description": "ISO timestamp" }
+      }
+    }
+  }
+}
